@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there 👋<br>I'm a biotechnology student interested in bioinformatics, artificial intelligence, and data-driven biological research. I enjoy learning how computational tools can be applied to solve real-world problems in biology and sustainability.<br>🔬 Currently exploring:<br>- Bioinformatics and computational biology<br>- Machine learning applications in biotechnology<br>- Sustainable bioethanol production using AI models<br><br>💻 Skills:<br>- Python<br>- R programming<br>- Basic machine learning<br>- Data analysis and visualization<br><br>📚 I use GitHub to:<br>- Document my academic projects<br>- Share code and experiments<br>- Learn and collaborate<br><br>Always learning something new!
+Hi there 👋<br>I'm a biotechnology student interested in bioinformatics, artificial intelligence, and data-driven biological research. I enjoy learning how computational tools can be applied to solve real-world problems in biology and sustainability.<br>🔬 Currently exploring:<br>- Bioinformatics and computational biology<br>- Machine learning applications in biotechnology<br> <br>💻 Skills:<br>- Python<br>- R programming<br>- Basic machine learning<br>- Data analysis and visualization<br><br>📚 I use GitHub to:<br>- Document my academic projects<br>- Share code and experiments<br>- Learn and collaborate<br><br>Always learning something new!
 
 
 # 💻 Tech Stack:
